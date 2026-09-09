@@ -214,7 +214,7 @@
 <div class="page">
   <div class="header">
     <div class="name">Joshua Warner</div>
-    <div class="title-tag">AI &amp; Data Leadership · Director / VP</div>
+    <div class="title-tag">Principal Data Scientist · AI &amp; Data Leadership</div>
     <div class="contact-row">
       <div class="contact-item"><span class="dot"></span> Minneapolis, MN</div>
       <div class="contact-item"><span class="dot"></span> linkedin.com/in/joshua-david-warner</div>
@@ -223,7 +223,7 @@
   </div>
 
   <div class="summary-band">
-    Data &amp; AI leader with 8+ years driving business transformation across healthcare, financial services, and enterprise environments. Proven track record building automated data pipelines, deploying production ML systems, and translating complex findings into strategic decisions for senior leadership. Deep expertise in Python, Snowflake, and cloud platforms across GCP and AWS. Passionate about scaling AI-driven capabilities and developing high-impact data teams. <span style="color:#a5b4fc; font-style:italic;">Seeking a Director or VP role where I can scale both the technology and the people — building AI functions that deliver measurable business outcomes.</span>
+    Data &amp; AI leader with 8+ years driving business transformation across healthcare, financial services, and enterprise environments. Currently Principal Data Scientist at Aroris Health, where I own the machine learning and data science function behind a payer contract analytics platform — architecting production ML systems, building the claims data infrastructure they run on, and scaling the practices and people around them. Deep expertise in Python, Snowflake, and cloud platforms across GCP and AWS. <span style="color:#a5b4fc; font-style:italic;">Equally at home owning a hard modeling problem end to end and building the team and standards that make the next one repeatable.</span>
   </div>
 
   <!-- CORE COMPETENCIES -->
@@ -253,17 +253,21 @@
       <div class="job">
         <div class="job-header">
           <div>
-            <div class="job-title">Senior Data Scientist</div>
+            <div class="job-title">Principal Data Scientist</div>
             <div class="job-company">Aroris Health</div>
+            <div style="font-size:0.75rem; color:#64748b; margin-top:3px;">Promoted from Senior Data Scientist · [Mon YYYY]</div>
           </div>
           <div class="job-date">Mar 2025 – Present</div>
         </div>
         <ul class="bullets">
+          <li>Own the <span class="highlight">machine learning and data science function</span> for a healthcare SaaS platform serving independent specialty practices and ambulatory surgery centers, setting technical direction as the company transitions from a services business to a software product.</li>
           <li>Architected and launched <span class="highlight">Live Claims Monitoring</span> — the company's first complete SaaS module — processing <span class="highlight">millions of claims</span> from 835 X12 files with <span class="highlight">100% accuracy at the claim level</span>, directly driving new A360 membership revenue from SaaS-only clients.</li>
-          <li>Built and deployed a <span class="highlight">competitor intelligence API</span> combining Claude API and Google Geodistance on GCP to compute provider proximity and specialization similarity, enabling clients to benchmark and respond to competitive threats in their markets.</li>
-          <li>Engineered production-grade parsers for <span class="highlight">835 and 837 X12 EDI formats</span> — co-developed with Claude and ChatGPT — enabling automated dispute submissions to payers and recovering <span class="highlight">tens of thousands of dollars annually</span> per client, delivering meaningful financial security to healthcare providers.</li>
+          <li>Engineered production-grade parsers for <span class="highlight">835 and 837 X12 EDI formats</span> (professional, institutional, and dental), extracting ~100 structured fields per service line and enabling automated dispute submissions that recover <span class="highlight">tens of thousands of dollars annually</span> per client.</li>
+          <li>Built and deployed a <span class="highlight">competitor intelligence API</span> on GCP combining LLM reasoning with geospatial analysis to rank comparable practices by proximity and clinical specialty. Rebuilt the scoring on <span class="highlight">deterministic NPI taxonomy matching</span> after proving the original approach misclassified direct competitors on live client data — cutting runtime from ~30 minutes to near-instant per file while improving accuracy.</li>
+          <li>Built <span class="highlight">CPT-level contract proposal modeling</span> that applies proposed payer fee schedules to historical claim volume, quantifying projected revenue impact so clients enter negotiations with defensible numbers.</li>
+          <li>Engineered automated <span class="highlight">CMS pricing pipelines</span> (RVU, GPCI, Clinical Lab Fee Schedule, ASP, ASC rate groups) as scheduled Cloud Run jobs with change detection and quarterly release handling, keeping every downstream rate model current on Medicare benchmarks.</li>
           <li>Built and maintained <span class="highlight">SOC2-compliant infrastructure on GCP</span> using Cloud Run, Vertex AI, Firebase, and Cloud SQL (PostgreSQL), ensuring enterprise-grade security and scalability for all platform modules.</li>
-          <li>Leveraged <span class="highlight">AI co-development practices</span> (Claude API, Vertex AI, MCP tooling) to accelerate feature delivery, establishing a repeatable pattern for shipping intelligent, API-first SaaS capabilities.</li>
+          <li>Defined the organization's <span class="highlight">AI services operating model</span>, establishing repeatable patterns (Claude API, Vertex AI, MCP tooling) for moving AI capabilities from prototype to production — and <span class="highlight">mentor analysts and serve on hiring panels</span> as the data function scales.</li>
         </ul>
       </div>
 
@@ -361,6 +365,7 @@
             <div class="skill-group-label">Languages</div>
             <div class="skill-tags">
               <span class="tag">Python (Expert)</span>
+              <span class="tag">pandas / Polars</span>
               <span class="tag">SQL</span>
               <span class="tag">R</span>
               <span class="tag">SAS</span>
@@ -380,8 +385,21 @@
               <span class="tag">Google Cloud SQL</span>
               <span class="tag">Firebase</span>
               <span class="tag">Cloud Run</span>
+              <span class="tag">FastAPI / Docker</span>
               <span class="tag">Hadoop Data Lake</span>
               <span class="tag">Oracle / DB2</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-label">Healthcare Domain</div>
+            <div class="skill-tags">
+              <span class="tag accent">X12 EDI (837 / 835)</span>
+              <span class="tag accent">CPT / HCPCS Coding</span>
+              <span class="tag accent">CMS Fee Schedules</span>
+              <span class="tag accent">Price Transparency (MRF)</span>
+              <span class="tag accent">Payer Contract Modeling</span>
+              <span class="tag accent">Revenue Cycle Management</span>
+              <span class="tag accent">SOC 2 Compliance</span>
             </div>
           </div>
           <div class="skill-group">
@@ -403,7 +421,7 @@
       <div class="section">
         <div class="section-label"><span>Education</span></div>
         <div class="edu-item">
-          <div class="edu-degree">B.S. Industrial &amp; Applied Mathematics</div>
+          <div class="edu-degree">B.S. Industrial &amp; Applied Mathematics, Minor in Statistics</div>
           <div class="edu-school">Metropolitan State University · Dec 2019</div>
           <div class="edu-detail">Operations Research · Regression · Linear Programming · Probability · Markov Chains</div>
         </div>
