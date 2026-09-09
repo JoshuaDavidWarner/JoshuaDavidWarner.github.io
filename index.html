@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Joshua Warner — AI & Data Leader</title>
+<title>Joshua Warner — Principal Data Scientist</title>
 
 <!-- Open Graph / LinkedIn Preview -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://joshuadavidwarner.github.io" />
-<meta property="og:title" content="Joshua Warner — AI & Data Leader" />
-<meta property="og:description" content="Senior Data Scientist specializing in AI-powered SaaS, LLM integration, and cloud architecture on GCP & AWS. 8+ years across healthcare, financial services, and enterprise." />
+<meta property="og:title" content="Joshua Warner — Principal Data Scientist" />
+<meta property="og:description" content="Principal Data Scientist at Aroris Health. Applied ML for healthcare payer economics — claims data infrastructure, contract analytics, and production LLM systems. 8+ years across healthcare, financial services, and enterprise." />
 <meta property="og:image" content="https://joshuadavidwarner.github.io/Photo_2026.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Joshua Warner — AI & Data Leader" />
-<meta name="twitter:description" content="Senior Data Scientist specializing in AI-powered SaaS, LLM integration, and cloud architecture on GCP & AWS." />
+<meta name="twitter:title" content="Joshua Warner — Principal Data Scientist" />
+<meta name="twitter:description" content="Principal Data Scientist at Aroris Health. Applied ML for healthcare payer economics — claims data, contract analytics, production LLM systems." />
 <meta name="twitter:image" content="https://joshuadavidwarner.github.io/Photo_2026.jpg" />
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -186,9 +186,9 @@
 <!-- HERO -->
 <div class="hero">
   <div>
-    <div class="hero-eyebrow">AI &amp; Data Leader · Director / VP</div>
+    <div class="hero-eyebrow">Principal Data Scientist · AI &amp; Data Leadership</div>
     <h1>Building <em>intelligent</em> systems that move the needle.</h1>
-    <p class="hero-sub">8+ years driving business transformation across healthcare, financial services, and enterprise. Specializing in AI-powered SaaS, cloud infrastructure, and LLM integration on GCP and AWS.</p>
+    <p class="hero-sub">8+ years driving business transformation across healthcare, financial services, and enterprise. Currently Principal Data Scientist at Aroris Health, owning the ML and data science function behind a payer contract analytics platform — from X12 claims infrastructure to production models that change what a practice gets paid.</p>
     <div class="hero-actions">
       <a href="resume.html" target="_blank" class="btn btn-primary">View Resume</a>
       <a href="https://www.linkedin.com/in/joshua-david-warner/" target="_blank" class="btn btn-outline">View LinkedIn</a>
@@ -199,7 +199,7 @@
     <img src="Photo_2026.jpg" alt="Joshua Warner" style="width:280px;height:280px;border-radius:50%;object-fit:cover;object-position:center top;border:3px solid var(--line);" />
     <div style="text-align:center;">
       <div style="font-size:1.1rem;font-weight:600;color:var(--ink);">Joshua Warner</div>
-      <div style="font-size:0.78rem;color:var(--accent);letter-spacing:0.5px;">AI & Data Leader</div>
+      <div style="font-size:0.78rem;color:var(--accent);letter-spacing:0.5px;">Principal Data Scientist</div>
     </div>
   </div>
 </div>
@@ -209,6 +209,7 @@
   <div class="section-label">Technical Skills</div>
   <div class="skills-strip">
     <span class="skill-pill">Python</span>
+    <span class="skill-pill">pandas / Polars</span>
     <span class="skill-pill">SQL</span>
     <span class="skill-pill">R</span>
     <span class="skill-pill">Claude API / Claude Code</span>
@@ -224,8 +225,13 @@
     <span class="skill-pill">Firebase</span>
     <span class="skill-pill">Google Cloud SQL</span>
     <span class="skill-pill">Amazon RDS · S3</span>
+    <span class="skill-pill">FastAPI / Docker</span>
     <span class="skill-pill">SOC2 Compliance</span>
     <span class="skill-pill">X12 EDI (835/837)</span>
+    <span class="skill-pill">CPT / HCPCS Coding</span>
+    <span class="skill-pill">CMS Fee Schedules</span>
+    <span class="skill-pill">Price Transparency (MRF)</span>
+    <span class="skill-pill">Payer Contract Modeling</span>
     <span class="skill-pill">Hadoop Data Lake</span>
     <span class="skill-pill">Data Pipeline Architecture</span>
   </div>
@@ -254,9 +260,9 @@
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
       </div>
       <h3>Competitor Intelligence API</h3>
-      <p>Deployed API combining Claude API and Google Geodistance to compute provider proximity and specialization similarity, giving healthcare clients real-time competitive intelligence.</p>
+      <p>Ranks comparable practices by proximity and clinical specialty so clients can benchmark their rates against the right peers. Rebuilt the scoring on deterministic NPI taxonomy matching after proving the original LLM approach misclassified direct competitors on live client data — cutting runtime from ~30 minutes to near-instant while improving accuracy.</p>
       <div class="project-tags">
-        <span class="project-tag">Claude API</span><span class="project-tag">GCP</span><span class="project-tag">Geodistance</span><span class="project-tag">REST API</span>
+        <span class="project-tag">Claude API</span><span class="project-tag">FastAPI</span><span class="project-tag">GCP</span><span class="project-tag">Geospatial</span><span class="project-tag">NPI Taxonomy</span>
       </div>
     </div>
 
@@ -269,6 +275,30 @@
       <p>Production-grade 835 and 837 X12 parsers co-developed with Claude and ChatGPT. Automates dispute submissions to payers, recovering tens of thousands of dollars annually per client.</p>
       <div class="project-tags">
         <span class="project-tag">Python</span><span class="project-tag">837 X12</span><span class="project-tag">Claude Code</span><span class="project-tag">Codex</span><span class="project-tag">PostgreSQL</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="win-badge win-blue">Aroris Health · Modeling</div>
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/><line x1="3" y1="20" x2="21" y2="20"/></svg>
+      </div>
+      <h3>Contract Proposal Modeling</h3>
+      <p>Applies proposed payer fee schedules to historical claim volume to project revenue impact at the CPT level, so practices walk into negotiations with a defensible number instead of a guess.</p>
+      <div class="project-tags">
+        <span class="project-tag">Python</span><span class="project-tag">CPT / HCPCS</span><span class="project-tag">Cloud SQL</span><span class="project-tag">Revenue Modeling</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="win-badge win-blue">Aroris Health · Infrastructure</div>
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/><path d="M12 2v4M12 18v4"/></svg>
+      </div>
+      <h3>CMS Pricing Data Platform</h3>
+      <p>Automated pipelines that keep Medicare benchmarks current — RVU, GPCI, Clinical Lab Fee Schedule, ASP, and ASC rate groups — as scheduled Cloud Run jobs with change detection and quarterly release handling.</p>
+      <div class="project-tags">
+        <span class="project-tag">Python</span><span class="project-tag">Cloud Run</span><span class="project-tag">Cloud Scheduler</span><span class="project-tag">Firebase</span><span class="project-tag">CMS Data</span>
       </div>
     </div>
 
@@ -318,12 +348,13 @@
     <div class="tl-item">
       <div class="tl-header">
         <div>
-          <div class="tl-role">Senior Data Scientist</div>
+          <div class="tl-role">Principal Data Scientist</div>
           <div class="tl-company">Aroris Health</div>
+          <div style="font-size:0.74rem;color:var(--muted);margin-top:3px;">Promoted from Senior Data Scientist · Sept 2026</div>
         </div>
         <div class="tl-date">Mar 2025 – Present</div>
       </div>
-      <p class="tl-desc">Designing and deploying AI-powered SaaS modules on GCP. Full product ownership from ML model development through customer-facing delivery, with SOC2-compliant infrastructure on Vertex AI, Cloud Run, Firebase, and Cloud SQL.</p>
+      <p class="tl-desc">Own the ML and data science function for a payer contract analytics platform. Launched the company's first SaaS module, built the X12 claims infrastructure it runs on, and set technical direction as the company shifts from services to software — on SOC2-compliant GCP infrastructure across Vertex AI, Cloud Run, Firebase, and Cloud SQL.</p>
     </div>
     <div class="tl-item">
       <div class="tl-header">
@@ -382,7 +413,7 @@
     </div>
     <div class="award-card">
       <div class="award-num">B.S.</div>
-      <div class="award-desc"><strong>Industrial & Applied Mathematics</strong><br>Metropolitan State University · 2019<br>Operations Research · Linear Programming · Markov Chains</div>
+      <div class="award-desc"><strong>Industrial & Applied Mathematics</strong><br>Minor in Statistics · Metropolitan State University · 2019<br>Operations Research · Linear Programming · Markov Chains</div>
     </div>
   </div>
 </section>
@@ -407,7 +438,7 @@
 </section>
 
 <footer>
-  © 2026 Joshua Warner · AI &amp; Data Leader · Minneapolis, MN
+  © 2026 Joshua Warner · Principal Data Scientist · Minneapolis, MN
 </footer>
 
 </body>
